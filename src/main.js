@@ -21,16 +21,26 @@ const futur = rooms.find(room => room.id === 'futur');
 const effectButtons = document.querySelectorAll('[data-effet]');
 const effectsStatus = document.querySelector('#effets-etat');
 const calmPreferred = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const futurText = document.querySelector('#futur-texte');
 const effects = createEffects(() => {
   syncEffectButtons();
   requestDraw();
+}, {
+  // Flash blanc : on relance l'animation CSS à chaque fois.
+  flash() {
+    viewport.classList.remove('is-flash');
+    void viewport.offsetWidth;
+    viewport.classList.add('is-flash');
+  },
+  text(show) { futurText.hidden = !show; },
 });
 let effectsClock = 0;
-let effectsTouched = false;
 let activeChunks = [];
 const hud = createHud({ sidebar: document.querySelector('#sidebar'), progress: document.querySelector('#progress'), travel: position => travel(position) });
 const loadedImages = new Map();
 const requestedImages = new Set();
+const pendingImages = new Set();
+let refreshTimer = null;
 
 function loadIllustrations(chunks) {
   for (const chunk of chunks) {
@@ -42,8 +52,14 @@ function loadIllustrations(chunks) {
       image.src = new URL('../' + path, import.meta.url);
       image.decode().then(() => {
         loadedImages.set(path, image);
-        renderer?.refreshIllustration(path);
-        requestDraw();
+        // Les peintures arrivent par dizaines : on regroupe les mises à jour de texture.
+        pendingImages.add(path);
+        clearTimeout(refreshTimer);
+        refreshTimer = setTimeout(() => {
+          renderer?.refreshIllustration(new Set(pendingImages));
+          pendingImages.clear();
+          requestDraw();
+        }, 150);
       }).catch(() => {});
     }
   }
@@ -148,11 +164,10 @@ function draw(time) {
     effectsStatus.textContent = inFutur
       ? 'Vous êtes dans la salle du Futur : les effets sont visibles.'
       : 'Les effets se voient dans la salle du Futur.';
-    // À la première entrée, les effets se lancent seuls « à certains moments ».
-    if (inFutur && !effectsTouched && !calmPreferred) {
-      effectsTouched = true;
-      effects.auto();
-    }
+    // À chaque entrée dans la salle du Futur, la séquence d'anomalies recommence ;
+    // en sortant, tout s'arrête.
+    if (inFutur && !calmPreferred) effects.startScenario();
+    else if (!inFutur) effects.stopAll();
   }
   const now = performance.now();
   effects.update(effectsClock ? Math.min((now - effectsClock) / 1000, .1) : 0);
@@ -266,6 +281,7 @@ document.querySelector('#reset').addEventListener('click', () => travel(entrance
 
 const effectActions = {
   aller: () => travel(roomEntrance(futur)),
+  scenario: () => effects.state().scenario ? effects.stopAll() : effects.startScenario(),
   auto: () => effects.state().auto ? effects.stopAll() : effects.auto(),
   lumiere: effects.toggleLight,
   panne: effects.blackout,
@@ -279,7 +295,7 @@ const effectActions = {
 };
 function syncEffectButtons() {
   const state = effects.state();
-  const pressed = { auto: state.auto, lumiere: state.lightOff, panne: state.blackout, feu: state.fire,
+  const pressed = { scenario: state.scenario, auto: state.auto, lumiere: state.lightOff, panne: state.blackout, feu: state.fire,
     'alternance-feu': state.fireCycle, nb: state.gray, 'alternance-nb': state.grayCycle,
     'rafales-contraste': state.contrastBursts };
   for (const button of effectButtons) {
@@ -291,8 +307,9 @@ function syncEffectButtons() {
 }
 for (const button of effectButtons) {
   button.addEventListener('click', () => {
-    effectsTouched = true;
-    effectActions[button.dataset.effet]();
+    const name = button.dataset.effet;
+    if (name !== 'aller' && name !== 'scenario') effects.stopScenario();
+    effectActions[name]();
   });
 }
 syncEffectButtons();

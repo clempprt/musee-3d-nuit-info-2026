@@ -59,6 +59,7 @@ La géométrie des salles se construit à l’approche et les données de rendu 
 | --- | --- | --- |
 | `assets/pluton.webp` | NASA / Johns Hopkins University Applied Physics Laboratory / Southwest Research Institute | Domaine public selon l’USGS. Réduction et compression WebP. [NASA](https://science.nasa.gov/photojournal/the-rich-color-variations-of-pluto/) · [Droits USGS](https://www.usgs.gov/media/images/pluto-new-horizons-mvic-enhanced-color-image) |
 | `assets/m87.webp` | EHT Collaboration, via ESO | CC BY 4.0. Réduction et compression WebP. [Image ESO](https://www.eso.org/public/images/eso1907a/) · [Licence](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/oeuvres/*.webp` | Peintures réalisées pour le musée, une par œuvre des salles Passé et Présent | Styles et consignes dans `assets/oeuvres/INVENTAIRE.md`. Réduction (900 px) et compression WebP. Elles remplacent les illustrations procédurales et les photos de Pluton et de M87*. |
 | Texture de marbre | Générée par le code (`src/marbre.js`) | Création de l’équipe, aucune image tierce. |
 | Maquettes et illustrations procédurales | Les Bronzés font du code | Représentations créées pour le musée. |
 

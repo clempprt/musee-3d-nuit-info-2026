@@ -72,7 +72,7 @@ async function contrastBursts(wait, put, pause) {
   }
 }
 
-export function createEffects(onChange) {
+export function createEffects(onChange, hooks = {}) {
   const channels = Object.fromEntries(Object.keys(REST).map(name =>
     [name, { value: REST[name], target: REST[name], rate: RATES[name] }]));
   const loops = new Map();
@@ -132,6 +132,40 @@ export function createEffects(onChange) {
 
   const loop = name => loops.get(name)?.kind;
 
+  // Séquence d'entrée dans la salle du Futur :
+  // 20 s de calme, puis des anomalies de 0,2 s de plus en plus rapprochées,
+  // puis une anomalie qui ne s'arrête plus : le musée prend feu, flash blanc et texte.
+  async function scenario(wait) {
+    const anomaly = async () => {
+      set('fire', 1, 40);
+      set('contrast', 1, 60);
+      set('light', .4, 30);
+      if (!await wait(200)) return false;
+      set('fire', 0, 40);
+      set('contrast', 0, 60);
+      set('light', 1, 30);
+      return true;
+    };
+    if (!await wait(20000)) return;
+    // La durée reste de 0,2 s ; c'est l'écart entre deux anomalies qui raccourcit.
+    for (let gap = 6000; gap > 170; gap *= .72) {
+      if (!await anomaly() || !await wait(gap)) return;
+    }
+    for (let i = 0; i < 6; i++) if (!await anomaly() || !await wait(170)) return;
+    // L'anomalie dure : la salle s'embrase.
+    set('fire', 1, 6);
+    set('light', .55, 5);
+    set('contrast', .55, 8);
+    if (!await wait(3200)) return;
+    set('contrast', 1, 30);
+    if (!await wait(500)) return;
+    hooks.flash?.();
+    set('contrast', .25, 3);
+    set('light', 1, 3);
+    if (!await wait(700)) return;
+    hooks.text?.(true);
+  }
+
   return {
     update(dt) {
       for (const channel of Object.values(channels)) {
@@ -146,6 +180,7 @@ export function createEffects(onChange) {
       || Object.values(channels).some(channel => channel.value !== channel.target),
     state: () => ({
       auto: [...loops.values()].some(token => token.kind === 'auto'),
+      scenario: loop('scenario') === 'scenario',
       lightOff: !loop('light') && channels.light.target === 0,
       blackout: loop('light') === 'panne',
       fire: !loop('fire') && channels.fire.target === 1,
@@ -168,6 +203,15 @@ export function createEffects(onChange) {
     cycleGray: () => loop('gray') === 'alternance'
       ? manual('gray', 0, 2.5)
       : run('gray', 'alternance', (wait, put) => grayMoments(wait, put, [900, 1800])),
+    startScenario() {
+      for (const name of Object.keys(channels)) manual(name, REST[name], 40);
+      hooks.text?.(false);
+      run('scenario', 'scenario', scenario);
+    },
+    stopScenario() {
+      if (loop('scenario')) stop('scenario');
+      hooks.text?.(false);
+    },
     // Mode automatique : les trois effets surgissent « à certains moments ».
     auto() {
       run('light', 'auto', async (wait, put, kick) => {
@@ -181,6 +225,8 @@ export function createEffects(onChange) {
     },
     stopAll() {
       clearTimeout(kickTimer);
+      stop('scenario');
+      hooks.text?.(false);
       for (const name of Object.keys(channels)) manual(name, REST[name], 4);
     },
   };

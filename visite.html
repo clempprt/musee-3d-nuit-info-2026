@@ -33,6 +33,10 @@
         </aside>
         <div id="progress" class="progress" role="group" aria-label="Progression du parcours"></div>
         <button id="inspect" type="button" class="inspect" hidden></button>
+        <div id="futur-texte" class="futur-texte" role="status" hidden>
+          <p class="futur-texte-titre">Le futur n’est jamais écrit d’avance.</p>
+          <p class="futur-texte-sous">Ce que nous imaginons aujourd’hui peut encore basculer.</p>
+        </div>
         <div class="mobile-controls" role="group" aria-label="Déplacements tactiles">
           <button type="button" data-move="left" aria-label="Aller à gauche">←</button>
           <button type="button" data-move="forward" aria-label="Avancer">↑</button>
@@ -54,6 +58,7 @@
         </div>
         <div class="effets-boutons" role="group" aria-label="Déclencher un effet">
           <button type="button" data-effet="aller">Aller dans la salle du Futur</button>
+          <button type="button" data-effet="scenario" class="effet-feu" aria-pressed="false">Lancer la séquence d’anomalies</button>
           <button type="button" data-effet="auto" aria-pressed="false">Mode automatique</button>
           <button type="button" data-effet="lumiere" aria-pressed="false">Éteindre les lumières</button>
           <button type="button" data-effet="panne" aria-pressed="false">Panne de courant</button>

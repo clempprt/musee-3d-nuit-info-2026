@@ -757,9 +757,10 @@ export function createRenderer(canvas, marbleImage, images) {
   gl.clearColor(.91, .905, .88, 1);
 
   return {
-    refreshIllustration(path) {
+    refreshIllustration(paths) {
+      const wanted = paths instanceof Set ? paths : new Set([paths]);
       for (const gpu of meshes.values()) {
-        if (!gpu.chunk.signs.some(sign => sign.illustration?.image === path)) continue;
+        if (!gpu.chunk.signs.some(sign => wanted.has(sign.illustration?.image))) continue;
         gl.deleteTexture(gpu.texture);
         gpu.texture = uploadSigns(gl, gpu.chunk.signs, images);
       }

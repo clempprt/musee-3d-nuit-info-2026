@@ -235,3 +235,17 @@ dialog p { line-height: 1.56; }
 .effets-boutons .effet-contraste[aria-pressed="true"] { background: #f5f0e5; color: #111; border-color: #fff; }
 .effets-boutons [data-effet="aller"] { background: #2d3a31; }
 .effets-note { font-size: .75rem; color: #9e9787; }
+/* Fin de la séquence d'anomalies : flash blanc puis texte par-dessus la salle en feu. */
+.viewport.is-flash::after { content: ''; position: absolute; inset: 0; z-index: 3; border-radius: inherit; pointer-events: none;
+  background: #fff; animation: flash-blanc 1.6s ease-out forwards; }
+@keyframes flash-blanc { 0%, 12% { opacity: 1; } 100% { opacity: 0; } }
+.futur-texte { position: absolute; inset: 0; z-index: 3; display: grid; place-content: center; gap: .8rem; padding: 2rem 19rem 2rem 2rem;
+  text-align: center; pointer-events: none; animation: texte-apparait 2.4s ease-out both;
+  background: radial-gradient(ellipse 55% 40% at 50% 50%, #000000b3, #00000059 55%, transparent 80%); border-radius: inherit; }
+.futur-texte-titre { font: 400 clamp(1.8rem, 4.6vw, 3.6rem)/1.08 var(--serif); color: #fff6ee; text-wrap: balance;
+  text-shadow: 0 0 .6rem #ff2a14, 0 0 2.2rem #b00a0a, 0 .15rem .4rem #000; }
+.futur-texte-sous { font-size: clamp(.95rem, 1.8vw, 1.2rem); color: #ffd9cf; text-shadow: 0 0 1rem #7a0000, 0 .1rem .3rem #000; }
+@keyframes texte-apparait { from { opacity: 0; transform: scale(1.06); filter: blur(6px); } to { opacity: 1; transform: none; filter: none; } }
+.sidebar.is-collapsed ~ .futur-texte { padding-right: 2rem; }
+@media (max-width: 42rem) { .futur-texte { padding: 1.5rem; } }
+@media (prefers-reduced-motion: reduce) { .viewport.is-flash::after { animation-duration: .01s; } }

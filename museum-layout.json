@@ -144,7 +144,7 @@
           "rotation": 1.5707963267948966,
           "dimensions": {
             "width": 1.5,
-            "height": 1.2,
+            "height": 1.13,
             "depth": 0.25
           },
           "footprint": {
@@ -154,16 +154,18 @@
           },
           "model": "map",
           "source": null,
-          "medium": "Illustration procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Illustration de l’œuvre « Papahānaumokuākea ».",
+          "medium": "Peinture · Aquarelle marine naturaliste",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Papahānaumokuākea » (aquarelle marine naturaliste).",
           "values": [
             "Responsabilité",
             "Transmission"
           ],
           "legacy": "Préserver des ressources pour les générations futures.",
-          "order": 0
+          "order": 0,
+          "image": "assets/oeuvres/papahanaumokuakea.webp",
+          "licenseUrl": null
         },
         {
           "id": "tiktaalik",
@@ -181,27 +183,29 @@
           },
           "rotation": 1.5707963267948966,
           "dimensions": {
-            "width": 1.5,
-            "height": 1.2,
+            "width": 1.17,
+            "height": 1.725,
             "depth": 0.25
           },
           "footprint": {
-            "width": 1.5,
+            "width": 1.17,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "fossil",
           "source": null,
-          "medium": "Illustration procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Illustration de l’œuvre « Tiktaalik ».",
+          "medium": "Peinture · Lavis naturaliste sépia",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Tiktaalik » (lavis naturaliste sépia).",
           "values": [
             "Mémoire",
             "Transmission"
           ],
           "legacy": "Conserver et interpréter les traces du passé.",
-          "order": 1
+          "order": 1,
+          "image": "assets/oeuvres/tiktaalik.webp",
+          "licenseUrl": null
         },
         {
           "id": "hpv",
@@ -219,27 +223,29 @@
           },
           "rotation": 1.5707963267948966,
           "dimensions": {
-            "width": 1.5,
-            "height": 1.2,
+            "width": 1.053,
+            "height": 1.725,
             "depth": 0.25
           },
           "footprint": {
-            "width": 1.5,
+            "width": 1.053,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "vial",
           "source": null,
-          "medium": "Illustration procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Illustration de l’œuvre « Vaccin contre les HPV ».",
+          "medium": "Peinture · Nature morte baroque",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Vaccin contre les HPV » (nature morte baroque).",
           "values": [
             "Soin",
             "Transmission"
           ],
           "legacy": "Développer de nouveaux moyens de prévention et de soin.",
-          "order": 2
+          "order": 2,
+          "image": "assets/oeuvres/hpv.webp",
+          "licenseUrl": null
         },
         {
           "id": "ips",
@@ -258,7 +264,7 @@
           "rotation": 1.5707963267948966,
           "dimensions": {
             "width": 1.85,
-            "height": 1.5,
+            "height": 1.85,
             "depth": 0.25
           },
           "footprint": {
@@ -268,16 +274,18 @@
           },
           "model": "cells",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Cellules souches pluripotentes induites ».",
+          "medium": "Peinture · Expressionnisme abstrait",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Cellules souches pluripotentes induites » (expressionnisme abstrait).",
           "values": [
             "Soin",
             "Transmission"
           ],
           "legacy": "Développer de nouveaux moyens de prévention et de soin.",
-          "order": 3
+          "order": 3,
+          "image": "assets/oeuvres/ips.webp",
+          "licenseUrl": null
         },
         {
           "id": "galaxyzoo",
@@ -296,7 +304,7 @@
           "rotation": 1.5707963267948966,
           "dimensions": {
             "width": 1.5,
-            "height": 1.2,
+            "height": 1.02,
             "depth": 0.25
           },
           "footprint": {
@@ -306,16 +314,18 @@
           },
           "model": "stars",
           "source": null,
-          "medium": "Illustration procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Illustration de l’œuvre « Galaxy Zoo ».",
+          "medium": "Peinture · Sérigraphie artisanale peinte",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Galaxy Zoo » (sérigraphie artisanale peinte).",
           "values": [
             "Entraide",
             "Transmission"
           ],
           "legacy": "Mettre les connaissances et compétences en commun.",
-          "order": 4
+          "order": 4,
+          "image": "assets/oeuvres/galaxyzoo.webp",
+          "licenseUrl": null
         },
         {
           "id": "hanny",
@@ -334,7 +344,7 @@
           "rotation": -1.5707963267948966,
           "dimensions": {
             "width": 1.5,
-            "height": 1.2,
+            "height": 1.5,
             "depth": 0.25
           },
           "footprint": {
@@ -344,16 +354,18 @@
           },
           "model": "stars",
           "source": null,
-          "medium": "Illustration procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Illustration de l’œuvre « Hanny’s Voorwerp ».",
+          "medium": "Peinture · Peinture symboliste",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Hanny’s Voorwerp » (peinture symboliste).",
           "values": [
             "Sérendipité",
             "Transmission"
           ],
           "legacy": "Prêter attention aux résultats inattendus.",
-          "order": 5
+          "order": 5,
+          "image": "assets/oeuvres/hanny.webp",
+          "licenseUrl": null
         },
         {
           "id": "iphone",
@@ -372,7 +384,7 @@
           "rotation": -1.5707963267948966,
           "dimensions": {
             "width": 1.5,
-            "height": 1.2,
+            "height": 1.5,
             "depth": 0.25
           },
           "footprint": {
@@ -382,16 +394,18 @@
           },
           "model": "chip",
           "source": null,
-          "medium": "Illustration procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Illustration de l’œuvre « Premier iPhone ».",
+          "medium": "Peinture · Pop art peint",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Premier iPhone » (pop art peint).",
           "values": [
             "Ingéniosité",
             "Transmission"
           ],
           "legacy": "Repousser les limites des techniques disponibles.",
-          "order": 6
+          "order": 6,
+          "image": "assets/oeuvres/iphone.webp",
+          "licenseUrl": null
         },
         {
           "id": "github",
@@ -409,27 +423,29 @@
           },
           "rotation": 1.5707963267948966,
           "dimensions": {
-            "width": 1.85,
-            "height": 1.5,
+            "width": 1.548,
+            "height": 2.127,
             "depth": 0.25
           },
           "footprint": {
-            "width": 1.85,
+            "width": 1.548,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "chip",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Création de GitHub ».",
+          "medium": "Peinture · Vorticisme",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Création de GitHub » (vorticisme).",
           "values": [
             "Ingéniosité",
             "Transmission"
           ],
           "legacy": "Repousser les limites des techniques disponibles.",
-          "order": 7
+          "order": 7,
+          "image": "assets/oeuvres/github.webp",
+          "licenseUrl": null
         },
         {
           "id": "khan",
@@ -448,7 +464,7 @@
           "rotation": 1.5707963267948966,
           "dimensions": {
             "width": 1.85,
-            "height": 1.5,
+            "height": 1.85,
             "depth": 0.25
           },
           "footprint": {
@@ -458,16 +474,18 @@
           },
           "model": "book",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Khan Academy ».",
+          "medium": "Peinture · Peinture naïve",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Khan Academy » (peinture naïve).",
           "values": [
             "Entraide",
             "Transmission"
           ],
           "legacy": "Mettre les connaissances et compétences en commun.",
-          "order": 8
+          "order": 8,
+          "image": "assets/oeuvres/khan.webp",
+          "licenseUrl": null
         },
         {
           "id": "svalbard",
@@ -485,27 +503,29 @@
           },
           "rotation": -1.5707963267948966,
           "dimensions": {
-            "width": 2.8,
-            "height": 2.25,
+            "width": 1.84,
+            "height": 2.6,
             "depth": 0.25
           },
           "footprint": {
-            "width": 2.8,
+            "width": 1.84,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "vault",
           "source": "https://www.seedvault.no/about/history/",
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « La réserve mondiale de semences ».",
+          "medium": "Peinture · Peinture métaphysique",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « La réserve mondiale de semences » (peinture métaphysique).",
           "values": [
             "Responsabilité",
             "Transmission"
           ],
           "legacy": "Préserver des ressources pour les générations futures.",
-          "order": 9
+          "order": 9,
+          "image": "assets/oeuvres/svalbard.webp",
+          "licenseUrl": null
         },
         {
           "id": "yinmn",
@@ -523,27 +543,29 @@
           },
           "rotation": -1.5707963267948966,
           "dimensions": {
-            "width": 2.8,
-            "height": 2.25,
+            "width": 1.82,
+            "height": 2.6,
             "depth": 0.25
           },
           "footprint": {
-            "width": 2.8,
+            "width": 1.82,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "pigment",
           "source": "https://chemistry.oregonstate.edu/impact/2016/06/the-story-of-yinmn-blue",
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Le bleu YInMn ».",
+          "medium": "Peinture · Monochrome texturé à la peinture minérale",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Le bleu YInMn » (monochrome texturé à la peinture minérale).",
           "values": [
             "Sérendipité",
             "Transmission"
           ],
           "legacy": "Prêter attention aux résultats inattendus.",
-          "order": 10
+          "order": 10,
+          "image": "assets/oeuvres/yinmn.webp",
+          "licenseUrl": null
         },
         {
           "id": "haiti",
@@ -561,27 +583,29 @@
           },
           "rotation": 1.5707963267948966,
           "dimensions": {
-            "width": 2.3,
-            "height": 1.9,
+            "width": 1.84,
+            "height": 2.6,
             "depth": 0.25
           },
           "footprint": {
-            "width": 2.3,
+            "width": 1.84,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "map",
           "source": null,
-          "medium": "Illustration procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Illustration de l’œuvre « Cartographier Haïti après le séisme ».",
+          "medium": "Peinture · Cartographie peinte à la gouache",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Cartographier Haïti après le séisme » (cartographie peinte à la gouache).",
           "values": [
             "Entraide",
             "Transmission"
           ],
           "legacy": "Mettre les connaissances et compétences en commun.",
-          "order": 11
+          "order": 11,
+          "image": "assets/oeuvres/haiti.webp",
+          "licenseUrl": null
         },
         {
           "id": "hayabusa",
@@ -599,27 +623,29 @@
           },
           "rotation": -1.5707963267948966,
           "dimensions": {
-            "width": 1.5,
-            "height": 1.2,
+            "width": 1.402,
+            "height": 1.725,
             "depth": 0.25
           },
           "footprint": {
-            "width": 1.5,
+            "width": 1.402,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "capsule",
           "source": null,
-          "medium": "Illustration procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Illustration de l’œuvre « Hayabusa ».",
+          "medium": "Peinture · Lavis japonais",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Hayabusa » (lavis japonais).",
           "values": [
             "Exploration",
             "Transmission"
           ],
           "legacy": "Explorer l’Univers et partager les observations.",
-          "order": 12
+          "order": 12,
+          "image": "assets/oeuvres/hayabusa.webp",
+          "licenseUrl": null
         },
         {
           "id": "neandertal",
@@ -638,7 +664,7 @@
           "rotation": -1.5707963267948966,
           "dimensions": {
             "width": 2.3,
-            "height": 1.9,
+            "height": 2.3,
             "depth": 0.25
           },
           "footprint": {
@@ -648,16 +674,18 @@
           },
           "model": "helix",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Le génome néandertalien ».",
+          "medium": "Peinture · Palimpseste peint abstrait",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Le génome néandertalien » (palimpseste peint abstrait).",
           "values": [
             "Mémoire",
             "Transmission"
           ],
           "legacy": "Conserver et interpréter les traces du passé.",
-          "order": 13
+          "order": 13,
+          "image": "assets/oeuvres/neandertal.webp",
+          "licenseUrl": null
         },
         {
           "id": "chili",
@@ -676,7 +704,7 @@
           "rotation": 1.5707963267948966,
           "dimensions": {
             "width": 1.85,
-            "height": 1.5,
+            "height": 1.34,
             "depth": 0.25
           },
           "footprint": {
@@ -686,16 +714,18 @@
           },
           "model": "capsule",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Les 33 mineurs chiliens ».",
+          "medium": "Peinture · Réalisme social latino-américain",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Les 33 mineurs chiliens » (réalisme social latino-américain).",
           "values": [
             "Entraide",
             "Transmission"
           ],
           "legacy": "Mettre les connaissances et compétences en commun.",
-          "order": 14
+          "order": 14,
+          "image": "assets/oeuvres/chili.webp",
+          "licenseUrl": null
         },
         {
           "id": "denisova",
@@ -714,7 +744,7 @@
           "rotation": 1.5707963267948966,
           "dimensions": {
             "width": 1.85,
-            "height": 1.5,
+            "height": 1.32,
             "depth": 0.25
           },
           "footprint": {
@@ -724,16 +754,18 @@
           },
           "model": "fossil",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Les Dénisoviens ».",
+          "medium": "Peinture · Peinture à l’encaustique",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Les Dénisoviens » (peinture à l’encaustique).",
           "values": [
             "Mémoire",
             "Transmission"
           ],
           "legacy": "Conserver et interpréter les traces du passé.",
-          "order": 15
+          "order": 15,
+          "image": "assets/oeuvres/denisova.webp",
+          "licenseUrl": null
         },
         {
           "id": "cellule",
@@ -752,7 +784,7 @@
           "rotation": -1.5707963267948966,
           "dimensions": {
             "width": 1.5,
-            "height": 1.2,
+            "height": 1.5,
             "depth": 0.25
           },
           "footprint": {
@@ -762,16 +794,18 @@
           },
           "model": "cells",
           "source": null,
-          "medium": "Illustration procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Illustration de l’œuvre « Un génome synthétique contrôle une cellule ».",
+          "medium": "Peinture · Surréalisme",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Un génome synthétique contrôle une cellule » (surréalisme).",
           "values": [
             "Recherche",
             "Transmission"
           ],
           "legacy": "Construire sur des observations et des outils reproductibles.",
-          "order": 16
+          "order": 16,
+          "image": "assets/oeuvres/cellule.webp",
+          "licenseUrl": null
         },
         {
           "id": "foldit",
@@ -790,7 +824,7 @@
           "rotation": -1.5707963267948966,
           "dimensions": {
             "width": 2.3,
-            "height": 1.9,
+            "height": 2.3,
             "depth": 0.25
           },
           "footprint": {
@@ -800,16 +834,18 @@
           },
           "model": "helix",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Les joueurs de Foldit ».",
+          "medium": "Peinture · Mosaïque de touches divisionnistes",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Les joueurs de Foldit » (mosaïque de touches divisionnistes).",
           "values": [
             "Entraide",
             "Transmission"
           ],
           "legacy": "Mettre les connaissances et compétences en commun.",
-          "order": 17
+          "order": 17,
+          "image": "assets/oeuvres/foldit.webp",
+          "licenseUrl": null
         },
         {
           "id": "crispr",
@@ -828,7 +864,7 @@
           "rotation": 1.5707963267948966,
           "dimensions": {
             "width": 2.3,
-            "height": 1.9,
+            "height": 2.3,
             "depth": 0.25
           },
           "footprint": {
@@ -838,16 +874,18 @@
           },
           "model": "helix",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « CRISPR-Cas9 ».",
+          "medium": "Peinture · Constructivisme",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « CRISPR-Cas9 » (constructivisme).",
           "values": [
             "Recherche",
             "Transmission"
           ],
           "legacy": "Construire sur des observations et des outils reproductibles.",
-          "order": 18
+          "order": 18,
+          "image": "assets/oeuvres/crispr.webp",
+          "licenseUrl": null
         },
         {
           "id": "higgs",
@@ -866,7 +904,7 @@
           "rotation": -1.5707963267948966,
           "dimensions": {
             "width": 2.8,
-            "height": 2.25,
+            "height": 1.927,
             "depth": 0.25
           },
           "footprint": {
@@ -876,16 +914,18 @@
           },
           "model": "detector",
           "source": "https://home.cern/science/physics/higgs-boson",
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Le boson de Higgs ».",
+          "medium": "Peinture · Abstraction géométrique",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Le boson de Higgs » (abstraction géométrique).",
           "values": [
             "Recherche",
             "Transmission"
           ],
           "legacy": "Construire sur des observations et des outils reproductibles.",
-          "order": 19
+          "order": 19,
+          "image": "assets/oeuvres/higgs.webp",
+          "licenseUrl": null
         },
         {
           "id": "raspberry",
@@ -904,7 +944,7 @@
           "rotation": -1.5707963267948966,
           "dimensions": {
             "width": 2.3,
-            "height": 1.9,
+            "height": 1.593,
             "depth": 0.25
           },
           "footprint": {
@@ -914,16 +954,18 @@
           },
           "model": "chip",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Raspberry Pi ».",
+          "medium": "Peinture · Précisionnisme",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Raspberry Pi » (précisionnisme).",
           "values": [
             "Ingéniosité",
             "Transmission"
           ],
           "legacy": "Repousser les limites des techniques disponibles.",
-          "order": 20
+          "order": 20,
+          "image": "assets/oeuvres/raspberry.webp",
+          "licenseUrl": null
         },
         {
           "id": "3doodler",
@@ -942,7 +984,7 @@
           "rotation": 1.5707963267948966,
           "dimensions": {
             "width": 1.85,
-            "height": 1.5,
+            "height": 1.85,
             "depth": 0.25
           },
           "footprint": {
@@ -952,16 +994,18 @@
           },
           "model": "vial",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « 3Doodler ».",
+          "medium": "Peinture · Gouache Memphis",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « 3Doodler » (gouache Memphis).",
           "values": [
             "Ingéniosité",
             "Transmission"
           ],
           "legacy": "Repousser les limites des techniques disponibles.",
-          "order": 21
+          "order": 21,
+          "image": "assets/oeuvres/3doodler.webp",
+          "licenseUrl": null
         },
         {
           "id": "enable",
@@ -979,27 +1023,29 @@
           },
           "rotation": 1.5707963267948966,
           "dimensions": {
-            "width": 2.8,
-            "height": 2.25,
+            "width": 1.82,
+            "height": 2.6,
             "depth": 0.25
           },
           "footprint": {
-            "width": 2.8,
+            "width": 1.82,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "hand",
           "source": "https://enablingthefuture.org/about/",
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « La communauté e-NABLE ».",
+          "medium": "Peinture · Portrait d’atelier à la tempera",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « La communauté e-NABLE » (portrait d’atelier à la tempera).",
           "values": [
             "Entraide",
             "Transmission"
           ],
           "legacy": "Mettre les connaissances et compétences en commun.",
-          "order": 22
+          "order": 22,
+          "image": "assets/oeuvres/enable.webp",
+          "licenseUrl": null
         },
         {
           "id": "burger",
@@ -1018,7 +1064,7 @@
           "rotation": -1.5707963267948966,
           "dimensions": {
             "width": 2.3,
-            "height": 1.9,
+            "height": 1.64,
             "depth": 0.25
           },
           "footprint": {
@@ -1028,16 +1074,18 @@
           },
           "model": "cells",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Un hamburger issu de cellules cultivées ».",
+          "medium": "Peinture · Hyperréalisme à l’acrylique",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Un hamburger issu de cellules cultivées » (hyperréalisme à l’acrylique).",
           "values": [
             "Sérendipité",
             "Transmission"
           ],
           "legacy": "Prêter attention aux résultats inattendus.",
-          "order": 23
+          "order": 23,
+          "image": "assets/oeuvres/burger.webp",
+          "licenseUrl": null
         },
         {
           "id": "hepatite",
@@ -1055,27 +1103,29 @@
           },
           "rotation": -1.5707963267948966,
           "dimensions": {
-            "width": 2.3,
-            "height": 1.9,
+            "width": 1.715,
+            "height": 2.6,
             "depth": 0.25
           },
           "footprint": {
-            "width": 2.3,
+            "width": 1.715,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "vial",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Antiviraux contre l’hépatite C ».",
+          "medium": "Peinture · Pastel figuratif",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Antiviraux contre l’hépatite C » (pastel figuratif).",
           "values": [
             "Soin",
             "Transmission"
           ],
           "legacy": "Développer de nouveaux moyens de prévention et de soin.",
-          "order": 24
+          "order": 24,
+          "image": "assets/oeuvres/hepatite.webp",
+          "licenseUrl": null
         },
         {
           "id": "missingmaps",
@@ -1094,7 +1144,7 @@
           "rotation": 1.5707963267948966,
           "dimensions": {
             "width": 2.3,
-            "height": 1.9,
+            "height": 1.663,
             "depth": 0.25
           },
           "footprint": {
@@ -1104,16 +1154,18 @@
           },
           "model": "map",
           "source": null,
-          "medium": "Illustration procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Illustration de l’œuvre « Missing Maps ».",
+          "medium": "Peinture · Collage pictural de papiers gouachés",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Missing Maps » (collage pictural de papiers gouachés).",
           "values": [
             "Entraide",
             "Transmission"
           ],
           "legacy": "Mettre les connaissances et compétences en commun.",
-          "order": 25
+          "order": 25,
+          "image": "assets/oeuvres/missingmaps.webp",
+          "licenseUrl": null
         },
         {
           "id": "rosetta",
@@ -1132,7 +1184,7 @@
           "rotation": -1.5707963267948966,
           "dimensions": {
             "width": 1.85,
-            "height": 1.5,
+            "height": 1.293,
             "depth": 0.25
           },
           "footprint": {
@@ -1142,16 +1194,18 @@
           },
           "model": "lander",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Rosetta et Philae ».",
+          "medium": "Peinture · Romantisme",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Rosetta et Philae » (romantisme).",
           "values": [
             "Exploration",
             "Transmission"
           ],
           "legacy": "Explorer l’Univers et partager les observations.",
-          "order": 26
+          "order": 26,
+          "image": "assets/oeuvres/rosetta.webp",
+          "licenseUrl": null
         },
         {
           "id": "beton",
@@ -1170,7 +1224,7 @@
           "rotation": -1.5707963267948966,
           "dimensions": {
             "width": 1.85,
-            "height": 1.5,
+            "height": 1.85,
             "depth": 0.25
           },
           "footprint": {
@@ -1180,16 +1234,18 @@
           },
           "model": "vault",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Béton autoréparant ».",
+          "medium": "Peinture · Art informel matiériste",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Béton autoréparant » (art informel matiériste).",
           "values": [
             "Sérendipité",
             "Transmission"
           ],
           "legacy": "Prêter attention aux résultats inattendus.",
-          "order": 27
+          "order": 27,
+          "image": "assets/oeuvres/beton.webp",
+          "licenseUrl": null
         },
         {
           "id": "falcon",
@@ -1207,27 +1263,29 @@
           },
           "rotation": 1.5707963267948966,
           "dimensions": {
-            "width": 2.3,
-            "height": 1.9,
+            "width": 1.82,
+            "height": 2.6,
             "depth": 0.25
           },
           "footprint": {
-            "width": 2.3,
+            "width": 1.82,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "rocket",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Falcon 9 revient se poser ».",
+          "medium": "Peinture · Aéropeinture futuriste",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Falcon 9 revient se poser » (aéropeinture futuriste).",
           "values": [
             "Ingéniosité",
             "Transmission"
           ],
           "legacy": "Repousser les limites des techniques disponibles.",
-          "order": 28
+          "order": 28,
+          "image": "assets/oeuvres/falcon.webp",
+          "licenseUrl": null
         },
         {
           "id": "naledi",
@@ -1245,27 +1303,29 @@
           },
           "rotation": 1.5707963267948966,
           "dimensions": {
-            "width": 1.85,
-            "height": 1.5,
+            "width": 1.505,
+            "height": 2.127,
             "depth": 0.25
           },
           "footprint": {
-            "width": 1.85,
+            "width": 1.505,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "fossil",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Homo naledi ».",
+          "medium": "Peinture · Grisaille à l’huile",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Homo naledi » (grisaille à l’huile).",
           "values": [
             "Mémoire",
             "Transmission"
           ],
           "legacy": "Conserver et interpréter les traces du passé.",
-          "order": 29
+          "order": 29,
+          "image": "assets/oeuvres/naledi.webp",
+          "licenseUrl": null
         },
         {
           "id": "paris",
@@ -1284,7 +1344,7 @@
           "rotation": -1.5707963267948966,
           "dimensions": {
             "width": 2.3,
-            "height": 1.9,
+            "height": 1.62,
             "depth": 0.25
           },
           "footprint": {
@@ -1294,16 +1354,18 @@
           },
           "model": "rings",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « L’Accord de Paris ».",
+          "medium": "Peinture · Muralisme à fresque",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « L’Accord de Paris » (muralisme à fresque).",
           "values": [
             "Responsabilité",
             "Transmission"
           ],
           "legacy": "Préserver des ressources pour les générations futures.",
-          "order": 30
+          "order": 30,
+          "image": "assets/oeuvres/paris.webp",
+          "licenseUrl": null
         },
         {
           "id": "pluton",
@@ -1322,7 +1384,7 @@
           "rotation": -1.5707963267948966,
           "dimensions": {
             "width": 2.3,
-            "height": 1.9,
+            "height": 2.3,
             "depth": 0.25
           },
           "footprint": {
@@ -1332,16 +1394,16 @@
           },
           "model": "planet",
           "source": "https://science.nasa.gov/photojournal/the-rich-color-variations-of-pluto/",
-          "medium": "Image d’archive",
-          "assetCredit": "NASA / Johns Hopkins APL / Southwest Research Institute",
-          "license": "Domaine public",
-          "alt": "Pluton sur fond noir, avec des zones beiges, bleues et rouges. Les couleurs ont été accentuées par l’équipe New Horizons.",
+          "medium": "Peinture · Pointillisme",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « New Horizons survole Pluton » (pointillisme).",
           "values": [
             "Exploration",
             "Transmission"
           ],
           "legacy": "Explorer l’Univers et partager les observations.",
-          "image": "assets/pluton.webp",
+          "image": "assets/oeuvres/pluton.webp",
           "licenseUrl": null,
           "order": 31
         },
@@ -1362,7 +1424,7 @@
           "rotation": 1.5707963267948966,
           "dimensions": {
             "width": 1.85,
-            "height": 1.5,
+            "height": 1.363,
             "depth": 0.25
           },
           "footprint": {
@@ -1372,16 +1434,18 @@
           },
           "model": "wave",
           "source": null,
-          "medium": "Illustration procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Illustration de l’œuvre « Ondes gravitationnelles ».",
+          "medium": "Peinture · Abstraction lyrique",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Ondes gravitationnelles » (abstraction lyrique).",
           "values": [
             "Recherche",
             "Transmission"
           ],
           "legacy": "Construire sur des observations et des outils reproductibles.",
-          "order": 32
+          "order": 32,
+          "image": "assets/oeuvres/ligo.webp",
+          "licenseUrl": null
         }
       ]
     },
@@ -1499,7 +1563,7 @@
           "rotation": 0.0,
           "dimensions": {
             "width": 2.3,
-            "height": 1.9,
+            "height": 2.3,
             "depth": 0.25
           },
           "footprint": {
@@ -1509,16 +1573,18 @@
           },
           "model": "chip",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « AlphaGo et Lee Sedol ».",
+          "medium": "Peinture · Dansaekhwa",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « AlphaGo et Lee Sedol » (dansaekhwa).",
           "values": [
             "Ingéniosité",
             "Transmission"
           ],
           "legacy": "Repousser les limites des techniques disponibles.",
-          "order": 0
+          "order": 0,
+          "image": "assets/oeuvres/alphago.webp",
+          "licenseUrl": null
         },
         {
           "id": "panda",
@@ -1536,27 +1602,29 @@
           },
           "rotation": 0.0,
           "dimensions": {
-            "width": 1.85,
-            "height": 1.5,
+            "width": 1.565,
+            "height": 2.127,
             "depth": 0.25
           },
           "footprint": {
-            "width": 1.85,
+            "width": 1.565,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "panda",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Le panda géant devient « vulnérable » ».",
+          "medium": "Peinture · Gongbi",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Le panda géant devient « vulnérable » » (gongbi).",
           "values": [
             "Responsabilité",
             "Transmission"
           ],
           "legacy": "Préserver des ressources pour les générations futures.",
-          "order": 1
+          "order": 1,
+          "image": "assets/oeuvres/panda.webp",
+          "licenseUrl": null
         },
         {
           "id": "solar",
@@ -1575,7 +1643,7 @@
           "rotation": 0.0,
           "dimensions": {
             "width": 2.8,
-            "height": 2.25,
+            "height": 1.973,
             "depth": 0.25
           },
           "footprint": {
@@ -1585,16 +1653,18 @@
           },
           "model": "plane",
           "source": "https://www.fai.org/news/10-years-since-solar-impulse-2-circumnavigation-complete",
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Solar Impulse 2 ».",
+          "medium": "Peinture · Paysage tonaliste",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Solar Impulse 2 » (paysage tonaliste).",
           "values": [
             "Ingéniosité",
             "Transmission"
           ],
           "legacy": "Repousser les limites des techniques disponibles.",
-          "order": 2
+          "order": 2,
+          "image": "assets/oeuvres/solar.webp",
+          "licenseUrl": null
         },
         {
           "id": "pet",
@@ -1613,7 +1683,7 @@
           "rotation": 0.0,
           "dimensions": {
             "width": 2.3,
-            "height": 1.9,
+            "height": 2.3,
             "depth": 0.25
           },
           "footprint": {
@@ -1623,16 +1693,18 @@
           },
           "model": "cells",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Une bactérie dégrade le PET ».",
+          "medium": "Peinture · Monotype à l’encre",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Une bactérie dégrade le PET » (monotype à l’encre).",
           "values": [
             "Responsabilité",
             "Transmission"
           ],
           "legacy": "Préserver des ressources pour les générations futures.",
-          "order": 3
+          "order": 3,
+          "image": "assets/oeuvres/pet.webp",
+          "licenseUrl": null
         },
         {
           "id": "buso",
@@ -1650,27 +1722,29 @@
           },
           "rotation": 0.0,
           "dimensions": {
-            "width": 2.3,
-            "height": 1.9,
+            "width": 1.82,
+            "height": 2.6,
             "depth": 0.25
           },
           "footprint": {
-            "width": 2.3,
+            "width": 1.82,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "stars",
           "source": null,
-          "medium": "Illustration procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Illustration de l’œuvre « Une supernova aperçue par hasard ».",
+          "medium": "Peinture · Nocturne impressionniste",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Une supernova aperçue par hasard » (nocturne impressionniste).",
           "values": [
             "Sérendipité",
             "Transmission"
           ],
           "legacy": "Prêter attention aux résultats inattendus.",
-          "order": 4
+          "order": 4,
+          "image": "assets/oeuvres/buso.webp",
+          "licenseUrl": null
         },
         {
           "id": "hywind",
@@ -1689,7 +1763,7 @@
           "rotation": 0.0,
           "dimensions": {
             "width": 1.5,
-            "height": 1.2,
+            "height": 1.107,
             "depth": 0.25
           },
           "footprint": {
@@ -1699,16 +1773,18 @@
           },
           "model": "helicopter",
           "source": null,
-          "medium": "Illustration procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Illustration de l’œuvre « Hywind Scotland ».",
+          "medium": "Peinture · Luminisme maritime",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Hywind Scotland » (luminisme maritime).",
           "values": [
             "Responsabilité",
             "Transmission"
           ],
           "legacy": "Préserver des ressources pour les générations futures.",
-          "order": 5
+          "order": 5,
+          "image": "assets/oeuvres/hywind.webp",
+          "licenseUrl": null
         },
         {
           "id": "jebel",
@@ -1727,7 +1803,7 @@
           "rotation": 0.0,
           "dimensions": {
             "width": 2.3,
-            "height": 1.9,
+            "height": 1.553,
             "depth": 0.25
           },
           "footprint": {
@@ -1737,16 +1813,18 @@
           },
           "model": "fossil",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Les fossiles de Jebel Irhoud ».",
+          "medium": "Peinture · Paysage oriental à l’huile en pleine pâte",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Les fossiles de Jebel Irhoud » (paysage oriental à l’huile en pleine pâte).",
           "values": [
             "Mémoire",
             "Transmission"
           ],
           "legacy": "Conserver et interpréter les traces du passé.",
-          "order": 6
+          "order": 6,
+          "image": "assets/oeuvres/jebel.webp",
+          "licenseUrl": null
         },
         {
           "id": "cart",
@@ -1765,7 +1843,7 @@
           "rotation": 3.141592653589793,
           "dimensions": {
             "width": 1.85,
-            "height": 1.5,
+            "height": 1.85,
             "depth": 0.25
           },
           "footprint": {
@@ -1775,16 +1853,18 @@
           },
           "model": "cells",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Thérapies CAR-T ».",
+          "medium": "Peinture · Expressionnisme",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Thérapies CAR-T » (expressionnisme).",
           "values": [
             "Soin",
             "Transmission"
           ],
           "legacy": "Développer de nouveaux moyens de prévention et de soin.",
-          "order": 7
+          "order": 7,
+          "image": "assets/oeuvres/cart.webp",
+          "licenseUrl": null
         },
         {
           "id": "kheops",
@@ -1803,7 +1883,7 @@
           "rotation": 0.0,
           "dimensions": {
             "width": 1.5,
-            "height": 1.2,
+            "height": 1.5,
             "depth": 0.25
           },
           "footprint": {
@@ -1813,16 +1893,18 @@
           },
           "model": "vault",
           "source": null,
-          "medium": "Illustration procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Illustration de l’œuvre « Une cavité dans la pyramide de Khéops ».",
+          "medium": "Peinture · Géométrie suprématiste",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Une cavité dans la pyramide de Khéops » (géométrie suprématiste).",
           "values": [
             "Mémoire",
             "Transmission"
           ],
           "legacy": "Conserver et interpréter les traces du passé.",
-          "order": 8
+          "order": 8,
+          "image": "assets/oeuvres/kheops.webp",
+          "licenseUrl": null
         },
         {
           "id": "tham",
@@ -1841,7 +1923,7 @@
           "rotation": 0.0,
           "dimensions": {
             "width": 1.85,
-            "height": 1.5,
+            "height": 1.85,
             "depth": 0.25
           },
           "footprint": {
@@ -1851,16 +1933,18 @@
           },
           "model": "rings",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Le sauvetage de Tham Luang ».",
+          "medium": "Peinture · Pastel sec dramatique",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Le sauvetage de Tham Luang » (pastel sec dramatique).",
           "values": [
             "Entraide",
             "Transmission"
           ],
           "legacy": "Mettre les connaissances et compétences en commun.",
-          "order": 9
+          "order": 9,
+          "image": "assets/oeuvres/tham.webp",
+          "licenseUrl": null
         },
         {
           "id": "petase",
@@ -1879,7 +1963,7 @@
           "rotation": 3.141592653589793,
           "dimensions": {
             "width": 1.5,
-            "height": 1.2,
+            "height": 1.147,
             "depth": 0.25
           },
           "footprint": {
@@ -1889,16 +1973,18 @@
           },
           "model": "helix",
           "source": null,
-          "medium": "Illustration procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Illustration de l’œuvre « Une enzyme plus efficace sur le PET ».",
+          "medium": "Peinture · Color field à l’acrylique",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Une enzyme plus efficace sur le PET » (color field à l’acrylique).",
           "values": [
             "Sérendipité",
             "Transmission"
           ],
           "legacy": "Prêter attention aux résultats inattendus.",
-          "order": 10
+          "order": 10,
+          "image": "assets/oeuvres/petase.webp",
+          "licenseUrl": null
         },
         {
           "id": "change",
@@ -1917,7 +2003,7 @@
           "rotation": 3.141592653589793,
           "dimensions": {
             "width": 1.85,
-            "height": 1.5,
+            "height": 1.295,
             "depth": 0.25
           },
           "footprint": {
@@ -1927,16 +2013,18 @@
           },
           "model": "lander",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Chang’e 4 ».",
+          "medium": "Peinture · Peinture traditionnelle chinoise",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Chang’e 4 » (peinture traditionnelle chinoise).",
           "values": [
             "Exploration",
             "Transmission"
           ],
           "legacy": "Explorer l’Univers et partager les observations.",
-          "order": 11
+          "order": 11,
+          "image": "assets/oeuvres/change.webp",
+          "licenseUrl": null
         },
         {
           "id": "m87",
@@ -1954,28 +2042,28 @@
           },
           "rotation": 3.141592653589793,
           "dimensions": {
-            "width": 2.3,
-            "height": 1.9,
+            "width": 2.092,
+            "height": 2.6,
             "depth": 0.25
           },
           "footprint": {
-            "width": 2.3,
+            "width": 2.092,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "blackhole",
           "source": "https://www.eso.org/public/images/eso1907a/",
-          "medium": "Image d’archive",
-          "assetCredit": "EHT Collaboration",
-          "license": "CC BY 4.0",
-          "alt": "Un anneau orange asymétrique entoure l’ombre centrale du trou noir M87*.",
+          "medium": "Peinture · Peinture à l’huile",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Le portrait de M87* » (peinture à l’huile).",
           "values": [
             "Exploration",
             "Transmission"
           ],
           "legacy": "Explorer l’Univers et partager les observations.",
-          "image": "assets/m87.webp",
-          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "image": "assets/oeuvres/m87.webp",
+          "licenseUrl": null,
           "order": 12
         },
         {
@@ -1994,27 +2082,29 @@
           },
           "rotation": 0.0,
           "dimensions": {
-            "width": 2.8,
-            "height": 2.25,
+            "width": 1.82,
+            "height": 2.6,
             "depth": 0.25
           },
           "footprint": {
-            "width": 2.8,
+            "width": 1.82,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "helix",
           "source": "https://www.who.int/news/item/31-12-2020-who-issues-its-first-emergency-use-validation-for-a-covid-19-vaccine-and-emphasizes-need-for-equitable-global-access",
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Vaccins à ARN messager ».",
+          "medium": "Peinture · Art nouveau",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Vaccins à ARN messager » (art nouveau).",
           "values": [
             "Soin",
             "Transmission"
           ],
           "legacy": "Développer de nouveaux moyens de prévention et de soin.",
-          "order": 13
+          "order": 13,
+          "image": "assets/oeuvres/arn.webp",
+          "licenseUrl": null
         },
         {
           "id": "xenobots",
@@ -2033,7 +2123,7 @@
           "rotation": 3.141592653589793,
           "dimensions": {
             "width": 2.3,
-            "height": 1.9,
+            "height": 2.3,
             "depth": 0.25
           },
           "footprint": {
@@ -2043,16 +2133,18 @@
           },
           "model": "cells",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Xénobots expérimentaux ».",
+          "medium": "Peinture · Biomorphisme abstrait",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Xénobots expérimentaux » (biomorphisme abstrait).",
           "values": [
             "Sérendipité",
             "Transmission"
           ],
           "legacy": "Prêter attention aux résultats inattendus.",
-          "order": 14
+          "order": 14,
+          "image": "assets/oeuvres/xenobots.webp",
+          "licenseUrl": null
         },
         {
           "id": "alphafold",
@@ -2070,27 +2162,29 @@
           },
           "rotation": 3.141592653589793,
           "dimensions": {
-            "width": 2.3,
-            "height": 1.9,
+            "width": 1.82,
+            "height": 2.6,
             "depth": 0.25
           },
           "footprint": {
-            "width": 2.3,
+            "width": 1.82,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "helix",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « AlphaFold ».",
+          "medium": "Peinture · Fauvisme",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « AlphaFold » (fauvisme).",
           "values": [
             "Recherche",
             "Transmission"
           ],
           "legacy": "Construire sur des observations et des outils reproductibles.",
-          "order": 15
+          "order": 15,
+          "image": "assets/oeuvres/alphafold.webp",
+          "licenseUrl": null
         },
         {
           "id": "orca",
@@ -2108,27 +2202,29 @@
           },
           "rotation": 0.0,
           "dimensions": {
-            "width": 2.3,
-            "height": 1.9,
+            "width": 1.863,
+            "height": 2.6,
             "depth": 0.25
           },
           "footprint": {
-            "width": 2.3,
+            "width": 1.863,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "vault",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Captage du CO₂ avec Orca ».",
+          "medium": "Peinture · Réalisme industriel à la caséine",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Captage du CO₂ avec Orca » (réalisme industriel à la caséine).",
           "values": [
             "Responsabilité",
             "Transmission"
           ],
           "legacy": "Préserver des ressources pour les générations futures.",
-          "order": 16
+          "order": 16,
+          "image": "assets/oeuvres/orca.webp",
+          "licenseUrl": null
         },
         {
           "id": "ingenuity",
@@ -2147,7 +2243,7 @@
           "rotation": 3.141592653589793,
           "dimensions": {
             "width": 1.5,
-            "height": 1.2,
+            "height": 1.148,
             "depth": 0.25
           },
           "footprint": {
@@ -2157,16 +2253,18 @@
           },
           "model": "helicopter",
           "source": null,
-          "medium": "Illustration procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Illustration de l’œuvre « Ingenuity ».",
+          "medium": "Peinture · Impressionnisme",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Ingenuity » (impressionnisme).",
           "values": [
             "Exploration",
             "Transmission"
           ],
           "legacy": "Explorer l’Univers et partager les observations.",
-          "order": 17
+          "order": 17,
+          "image": "assets/oeuvres/ingenuity.webp",
+          "licenseUrl": null
         },
         {
           "id": "paludisme",
@@ -2185,7 +2283,7 @@
           "rotation": 3.141592653589793,
           "dimensions": {
             "width": 1.5,
-            "height": 1.2,
+            "height": 1.147,
             "depth": 0.25
           },
           "footprint": {
@@ -2195,16 +2293,18 @@
           },
           "model": "vial",
           "source": null,
-          "medium": "Illustration procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Illustration de l’œuvre « Un vaccin contre le paludisme ».",
+          "medium": "Peinture · Réalisme humaniste",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Un vaccin contre le paludisme » (réalisme humaniste).",
           "values": [
             "Soin",
             "Transmission"
           ],
           "legacy": "Développer de nouveaux moyens de prévention et de soin.",
-          "order": 18
+          "order": 18,
+          "image": "assets/oeuvres/paludisme.webp",
+          "licenseUrl": null
         },
         {
           "id": "nif",
@@ -2222,27 +2322,29 @@
           },
           "rotation": 0.0,
           "dimensions": {
-            "width": 2.3,
-            "height": 1.9,
+            "width": 1.84,
+            "height": 2.6,
             "depth": 0.25
           },
           "footprint": {
-            "width": 2.3,
+            "width": 1.84,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "detector",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Allumage de fusion au NIF ».",
+          "medium": "Peinture · Clair-obscur ténébriste",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Allumage de fusion au NIF » (clair-obscur ténébriste).",
           "values": [
             "Recherche",
             "Transmission"
           ],
           "legacy": "Construire sur des observations et des outils reproductibles.",
-          "order": 19
+          "order": 19,
+          "image": "assets/oeuvres/nif.webp",
+          "licenseUrl": null
         },
         {
           "id": "dart",
@@ -2261,7 +2363,7 @@
           "rotation": 3.141592653589793,
           "dimensions": {
             "width": 1.85,
-            "height": 1.5,
+            "height": 1.85,
             "depth": 0.25
           },
           "footprint": {
@@ -2271,16 +2373,18 @@
           },
           "model": "lander",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « DART dévie Dimorphos ».",
+          "medium": "Peinture · Futurisme",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « DART dévie Dimorphos » (futurisme).",
           "values": [
             "Exploration",
             "Transmission"
           ],
           "legacy": "Explorer l’Univers et partager les observations.",
-          "order": 20
+          "order": 20,
+          "image": "assets/oeuvres/dart.webp",
+          "licenseUrl": null
         },
         {
           "id": "webb",
@@ -2298,27 +2402,29 @@
           },
           "rotation": 0.0,
           "dimensions": {
-            "width": 2.8,
-            "height": 2.25,
+            "width": 1.593,
+            "height": 2.6,
             "depth": 0.25
           },
           "footprint": {
-            "width": 2.8,
+            "width": 1.593,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "webb",
           "source": "https://science.nasa.gov/mission/webb/webbs-first-images/",
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « James-Webb ».",
+          "medium": "Peinture · Art déco",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « James-Webb » (art déco).",
           "values": [
             "Exploration",
             "Transmission"
           ],
           "legacy": "Explorer l’Univers et partager les observations.",
-          "order": 21
+          "order": 21,
+          "image": "assets/oeuvres/webb.webp",
+          "licenseUrl": null
         },
         {
           "id": "chatgpt",
@@ -2336,27 +2442,29 @@
           },
           "rotation": 3.141592653589793,
           "dimensions": {
-            "width": 1.85,
-            "height": 1.5,
+            "width": 1.505,
+            "height": 2.127,
             "depth": 0.25
           },
           "footprint": {
-            "width": 1.85,
+            "width": 1.505,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "chip",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Lancement public de ChatGPT ».",
+          "medium": "Peinture · Orphisme",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Lancement public de ChatGPT » (orphisme).",
           "values": [
             "Ingéniosité",
             "Transmission"
           ],
           "legacy": "Repousser les limites des techniques disponibles.",
-          "order": 22
+          "order": 22,
+          "image": "assets/oeuvres/chatgpt.webp",
+          "licenseUrl": null
         },
         {
           "id": "endurance",
@@ -2374,27 +2482,29 @@
           },
           "rotation": 0.0,
           "dimensions": {
-            "width": 2.3,
-            "height": 1.9,
+            "width": 1.82,
+            "height": 2.6,
             "depth": 0.25
           },
           "footprint": {
-            "width": 2.3,
+            "width": 1.82,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "ship",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « L’épave de l’Endurance ».",
+          "medium": "Peinture · Peinture sous-marine au glacis vert",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « L’épave de l’Endurance » (peinture sous-marine au glacis vert).",
           "values": [
             "Mémoire",
             "Transmission"
           ],
           "legacy": "Conserver et interpréter les traces du passé.",
-          "order": 23
+          "order": 23,
+          "image": "assets/oeuvres/endurance.webp",
+          "licenseUrl": null
         },
         {
           "id": "t2t",
@@ -2413,7 +2523,7 @@
           "rotation": 3.141592653589793,
           "dimensions": {
             "width": 1.5,
-            "height": 1.2,
+            "height": 1.5,
             "depth": 0.25
           },
           "footprint": {
@@ -2423,16 +2533,18 @@
           },
           "model": "helix",
           "source": null,
-          "medium": "Illustration procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Illustration de l’œuvre « Un génome humain de référence sans lacunes ».",
+          "medium": "Peinture · Enluminure contemporaine à la détrempe",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Un génome humain de référence sans lacunes » (enluminure contemporaine à la détrempe).",
           "values": [
             "Recherche",
             "Transmission"
           ],
           "legacy": "Construire sur des observations et des outils reproductibles.",
-          "order": 24
+          "order": 24,
+          "image": "assets/oeuvres/t2t.webp",
+          "licenseUrl": null
         },
         {
           "id": "casgevy",
@@ -2451,7 +2563,7 @@
           "rotation": 3.141592653589793,
           "dimensions": {
             "width": 2.3,
-            "height": 1.9,
+            "height": 2.3,
             "depth": 0.25
           },
           "footprint": {
@@ -2461,16 +2573,18 @@
           },
           "model": "helix",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Casgevy ».",
+          "medium": "Peinture · Cubisme",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Casgevy » (cubisme).",
           "values": [
             "Soin",
             "Transmission"
           ],
           "legacy": "Développer de nouveaux moyens de prévention et de soin.",
-          "order": 25
+          "order": 25,
+          "image": "assets/oeuvres/casgevy.webp",
+          "licenseUrl": null
         },
         {
           "id": "bbnj",
@@ -2489,7 +2603,7 @@
           "rotation": 0.0,
           "dimensions": {
             "width": 1.85,
-            "height": 1.5,
+            "height": 1.253,
             "depth": 0.25
           },
           "footprint": {
@@ -2499,16 +2613,18 @@
           },
           "model": "map",
           "source": null,
-          "medium": "Illustration procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Illustration de l’œuvre « Traité sur la biodiversité en haute mer ».",
+          "medium": "Peinture · Glacis à l’huile de marine nocturne",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Traité sur la biodiversité en haute mer » (glacis à l’huile de marine nocturne).",
           "values": [
             "Responsabilité",
             "Transmission"
           ],
           "legacy": "Préserver des ressources pour les générations futures.",
-          "order": 26
+          "order": 26,
+          "image": "assets/oeuvres/bbnj.webp",
+          "licenseUrl": null
         },
         {
           "id": "papyrus",
@@ -2527,7 +2643,7 @@
           "rotation": 0.0,
           "dimensions": {
             "width": 2.8,
-            "height": 2.25,
+            "height": 2.013,
             "depth": 0.25
           },
           "footprint": {
@@ -2537,16 +2653,18 @@
           },
           "model": "scroll",
           "source": "https://scrollprize.org/grandprize",
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Les papyrus d’Herculanum ».",
+          "medium": "Peinture · Nature morte flamande",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Les papyrus d’Herculanum » (nature morte flamande).",
           "values": [
             "Mémoire",
             "Transmission"
           ],
           "legacy": "Conserver et interpréter les traces du passé.",
-          "order": 27
+          "order": 27,
+          "image": "assets/oeuvres/papyrus.webp",
+          "licenseUrl": null
         },
         {
           "id": "egypte",
@@ -2565,7 +2683,7 @@
           "rotation": 3.141592653589793,
           "dimensions": {
             "width": 1.85,
-            "height": 1.5,
+            "height": 1.38,
             "depth": 0.25
           },
           "footprint": {
@@ -2575,16 +2693,18 @@
           },
           "model": "map",
           "source": null,
-          "medium": "Illustration procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Illustration de l’œuvre « L’Égypte élimine le paludisme ».",
+          "medium": "Peinture · Orientalisme paysager",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « L’Égypte élimine le paludisme » (orientalisme paysager).",
           "values": [
             "Soin",
             "Transmission"
           ],
           "legacy": "Développer de nouveaux moyens de prévention et de soin.",
-          "order": 28
+          "order": 28,
+          "image": "assets/oeuvres/egypte.webp",
+          "licenseUrl": null
         },
         {
           "id": "willow",
@@ -2603,7 +2723,7 @@
           "rotation": 3.141592653589793,
           "dimensions": {
             "width": 1.85,
-            "height": 1.5,
+            "height": 1.85,
             "depth": 0.25
           },
           "footprint": {
@@ -2613,16 +2733,18 @@
           },
           "model": "chip",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Willow et les erreurs quantiques ».",
+          "medium": "Peinture · Op art à la gouache",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Willow et les erreurs quantiques » (op art à la gouache).",
           "values": [
             "Recherche",
             "Transmission"
           ],
           "legacy": "Construire sur des observations et des outils reproductibles.",
-          "order": 29
+          "order": 29,
+          "image": "assets/oeuvres/willow.webp",
+          "licenseUrl": null
         },
         {
           "id": "edition",
@@ -2640,27 +2762,29 @@
           },
           "rotation": 0.0,
           "dimensions": {
-            "width": 1.85,
-            "height": 1.5,
+            "width": 1.438,
+            "height": 2.127,
             "depth": 0.25
           },
           "footprint": {
-            "width": 1.85,
+            "width": 1.438,
             "depth": 0.25,
             "allocationM2": 3
           },
           "model": "helix",
           "source": null,
-          "medium": "Maquette procédurale",
-          "assetCredit": "Les Bronzés font du code",
-          "license": null,
-          "alt": "Maquette de l’œuvre « Une thérapie génétique personnalisée ».",
+          "medium": "Peinture · Intimisme à l’huile",
+          "assetCredit": "Peinture réalisée pour le musée",
+          "license": "Création pour le musée",
+          "alt": "Peinture de l’œuvre « Une thérapie génétique personnalisée » (intimisme à l’huile).",
           "values": [
             "Sérendipité",
             "Transmission"
           ],
           "legacy": "Prêter attention aux résultats inattendus.",
-          "order": 30
+          "order": 30,
+          "image": "assets/oeuvres/edition.webp",
+          "licenseUrl": null
         }
       ]
     },
