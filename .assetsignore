@@ -1,0 +1,16 @@
+# Fichiers du dépôt qui ne doivent PAS être publiés sur le site.
+.git
+.github
+.gitignore
+.assetsignore
+.wrangler
+node_modules
+wrangler.jsonc
+README.md
+worker
+functions
+lib
+ci
+docs
+tools
+public
