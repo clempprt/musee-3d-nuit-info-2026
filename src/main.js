@@ -1,9 +1,10 @@
-import { entrance, locationAt, roomEntrance } from './gallery.js';
+import { entrance, locationAt, roomEntrance, rooms } from './gallery.js';
 import { setupPlan } from './plan.js';
 import { createScene, inspectRay, intersectsPlayer } from './scene.js';
 import { cameraView, createRenderer, viewRay } from './renderer.js';
 import { textureMarbre } from './marbre.js';
 import { createHud } from './hud.js';
+import { createEffects } from './effets.js';
 
 const canvas = document.querySelector('#gallery');
 const visit = document.querySelector('#visit');
@@ -15,6 +16,17 @@ const dialog = document.querySelector('#cartel');
 const camera = { ...entrance };
 const scene = createScene();
 const source = document.querySelector('#cartel-source');
+const viewport = document.querySelector('.viewport');
+const futur = rooms.find(room => room.id === 'futur');
+const effectButtons = document.querySelectorAll('[data-effet]');
+const effectsStatus = document.querySelector('#effets-etat');
+const calmPreferred = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const effects = createEffects(() => {
+  syncEffectButtons();
+  requestDraw();
+});
+let effectsClock = 0;
+let effectsTouched = false;
 let activeChunks = [];
 const hud = createHud({ sidebar: document.querySelector('#sidebar'), progress: document.querySelector('#progress'), travel: position => travel(position) });
 const loadedImages = new Map();
@@ -129,10 +141,25 @@ function draw(time) {
   if (forward || side) movePlayer(forward, side, elapsed * 3);
   updateChunks();
   const currentRoom = locationAt(camera.x, camera.z);
+  const inFutur = currentRoom === futur;
   if (currentRoom && currentRoom !== previousRoom) {
     room.textContent = currentRoom.title;
     previousRoom = currentRoom;
+    effectsStatus.textContent = inFutur
+      ? 'Vous êtes dans la salle du Futur : les effets sont visibles.'
+      : 'Les effets se voient dans la salle du Futur.';
+    // À la première entrée, les effets se lancent seuls « à certains moments ».
+    if (inFutur && !effectsTouched && !calmPreferred) {
+      effectsTouched = true;
+      effects.auto();
+    }
   }
+  const now = performance.now();
+  effects.update(effectsClock ? Math.min((now - effectsClock) / 1000, .1) : 0);
+  effectsClock = now;
+  const effectValues = effects.values();
+  viewport.style.setProperty('--feu', inFutur ? effectValues.fire.toFixed(3) : '0');
+  const futurVisible = activeChunks.some(chunk => chunk.id === 'futur');
 
   const currentView = view();
   const hit = inspectRay(currentView.eye, currentView.forward, interaction);
@@ -141,10 +168,11 @@ function draw(time) {
     inspect.hidden = !hit;
     if (hit) inspect.textContent = `Lire le cartel · ${hit.title}`;
   }
-  renderer.draw(currentView, activeChunks);
+  renderer.draw(currentView, activeChunks, { ...effectValues, contrast: inFutur ? effectValues.contrast : 0,
+    time: now / 1000 % 1000 });
   hud.update(camera);
   lastFrame = held.size ? time : 0;
-  if (held.size) requestDraw();
+  if (held.size || (futurVisible && effects.busy())) requestDraw();
 }
 
 canvas.addEventListener('keydown', event => {
@@ -235,6 +263,39 @@ function travel(cameraPosition) {
   requestDraw();
 }
 document.querySelector('#reset').addEventListener('click', () => travel(entrance));
+
+const effectActions = {
+  aller: () => travel(roomEntrance(futur)),
+  auto: () => effects.state().auto ? effects.stopAll() : effects.auto(),
+  lumiere: effects.toggleLight,
+  panne: effects.blackout,
+  contraste: effects.contrast,
+  'rafales-contraste': effects.cycleContrast,
+  feu: effects.toggleFire,
+  'alternance-feu': effects.cycleFire,
+  nb: effects.toggleGray,
+  'alternance-nb': effects.cycleGray,
+  stop: effects.stopAll,
+};
+function syncEffectButtons() {
+  const state = effects.state();
+  const pressed = { auto: state.auto, lumiere: state.lightOff, panne: state.blackout, feu: state.fire,
+    'alternance-feu': state.fireCycle, nb: state.gray, 'alternance-nb': state.grayCycle,
+    'rafales-contraste': state.contrastBursts };
+  for (const button of effectButtons) {
+    const name = button.dataset.effet;
+    if (name in pressed) button.setAttribute('aria-pressed', String(pressed[name]));
+  }
+  document.querySelector('[data-effet="lumiere"]').textContent =
+    state.lightOff ? 'Rallumer les lumières' : 'Éteindre les lumières';
+}
+for (const button of effectButtons) {
+  button.addEventListener('click', () => {
+    effectsTouched = true;
+    effectActions[button.dataset.effet]();
+  });
+}
+syncEffectButtons();
 setupPlan(room => travel(roomEntrance(room)), () => movement.clear());
 document.addEventListener('visibilitychange', () => {
   movement.clear();

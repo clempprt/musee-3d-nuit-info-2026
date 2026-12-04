@@ -101,7 +101,8 @@ function buildChunk(id, area, detail) {
     const corners = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([a, b]) =>
       [x + a * width / 2, y + b * height / 2, z]);
     const normal = [0, 0, 1];
-    quad(corners, [normal, normal, normal, normal], '#ffffff', 0, placard, uv);
+    // emissive = 1 marque une toile, pour le passage en noir et blanc.
+    quad(corners, [normal, normal, normal, normal], '#ffffff', illustration ? 1 : 0, placard, uv);
   }
   function ring(x, y, z, radius, tube, tilt, hex) {
     const radialSegments = 24;
@@ -243,7 +244,7 @@ function buildChunk(id, area, detail) {
       sign(0, cy, style.depth / 2 + .003, artW, artH, title, caption, true, { model: exhibit.model, accent,
         image: exhibit.image, aspect: artW / artH, seed: exhibit.id });
       // Petit cartel discret, en bas à droite du cadre.
-      box(w / 2 - .08, cy - h / 2 - .2, -.1, .15, .09, .008, '#eee8da');
+      box(w / 2 - .08, cy - h / 2 - .2, -.1, .15, .09, .008, '#2b2723');
       // Halo chaud du spot sur le mur, et le spot lui-même au plafond.
       spots.push({ x: room.position.x + x, y: y + cy, z: room.position.z + z, yaw: exhibit.rotation });
       const ceiling = room.dimensions.height - exhibit.position.y;

@@ -43,6 +43,8 @@ uniform vec4 spots[40];
 uniform int spotCount;
 uniform int contactCount;
 uniform vec4 localLighting;
+// Effets de la salle du Futur : x lumière (1 allumée, 0 éteinte), y feu, z noir et blanc, w temps (s).
+uniform vec4 effects;
 in vec3 worldPosition;
 in vec3 surfaceNormal;
 in vec3 baseColor;
@@ -70,6 +72,13 @@ float noise2(vec2 point) {
   blend = blend * blend * (3.0 - 2.0 * blend);
   return mix(mix(hash2(cell), hash2(cell + vec2(1, 0)), blend.x),
     mix(hash2(cell + vec2(0, 1)), hash2(cell + vec2(1)), blend.x), blend.y);
+}
+
+// Vacillement des flammes, variable dans le temps et selon la position.
+float fireFlicker(vec3 p) {
+  float t = effects.w;
+  float wave = noise2(vec2(t * 7.0 + p.x * .35, t * 5.3 + p.z * .35));
+  return .55 + .45 * wave * (.65 + .35 * sin(t * 23.0 + p.x * 1.3));
 }
 
 float contactShadow(vec2 position) {
@@ -105,7 +114,12 @@ void main() {
     vec2 uv = surfaceUv * vec2(.5, .125 * float(textureSize(plaqueAtlas, 0).x) / float(textureSize(plaqueAtlas, 0).y));
     vec4 plaque = texture(plaqueAtlas, uv);
     if (plaque.a < .35) discard;
-    fragment = vec4(plaque.rgb, 1.0);
+    vec3 tone = plaque.rgb;
+    // Les toiles (emissive = 1) passent en noir et blanc ; cartels et lettrages restent en couleur.
+    if (emissive > .5) tone = mix(tone, vec3(dot(tone, vec3(.299, .587, .114))), effects.z);
+    tone *= mix(.08, 1.0, effects.x);
+    tone = mix(tone, tone * vec3(1.2, .26, .22) + vec3(.24, .0, .0) * fireFlicker(worldPosition), effects.y * .92);
+    fragment = vec4(tone, 1.0);
     return;
   }
   if (surface == 7) {
@@ -116,7 +130,12 @@ void main() {
     return;
   }
   if (emissive > .3) {
-    fragment = vec4(min(baseColor * (1.0 + emissive), vec3(1.0)), 1.0);
+    vec3 glow = min(baseColor * (1.0 + emissive), vec3(1.0));
+    // Les dalles du plafond s'éteignent une à une quand la lumière baisse.
+    float tile = step(hash2(floor(worldPosition.xz * .67) + 3.0), effects.x * 1.02 - .01);
+    glow *= .04 + .96 * tile;
+    glow = mix(glow, vec3(1.0, .1, .05) * (.55 + .6 * fireFlicker(worldPosition)), effects.y * .92);
+    fragment = vec4(glow, 1.0);
     return;
   }
 
@@ -235,18 +254,53 @@ void main() {
     spotLight += vec3(1.0, .86, .66) * cone * facing * 1.25 / (1.0 + dist * dist * .012);
   }
   light = light * .72 + spotLight;
+  // Coupure de courant : il ne reste qu'une faible lueur.
+  float power = mix(.06, 1.0, effects.x);
+  light *= power;
+  // Incendie : lumière rouge orangé qui vacille, plus forte près du sol.
+  float low = 1.0 - smoothstep(0.0, 4.5, p.y);
+  vec3 fireLight = vec3(1.0, .09, .04) * (1.5 * low + .5) * fireFlicker(p);
+  light = mix(light, light * vec3(.55, .1, .08) + fireLight, effects.y);
   vec3 lit = linearAlbedo * light * softShadow * EXPOSURE;
   bool reflectiveMetal = surface == 3 || surface == 6;
   if (reflectiveMetal || polished) {
     vec3 halfVector = normalize(lamp + normalize(eye - p));
     float glint = pow(max(dot(normal, halfVector), 0.0), reflectiveMetal ? 34.0 : 23.0);
     float reflection = (reflectiveMetal ? .50 : .16) * glint * (direct + .1);
-    lit += vec3(1.0, .88, .68) * reflection * softShadow;
+    lit += mix(vec3(1.0, .88, .68), vec3(1.0, .12, .08), effects.y) * reflection * softShadow * power;
   }
 
   float haze = smoothstep(14.0, 85.0, viewDepth) * .76;
   vec3 display = pow(filmic(lit), vec3(1.0 / 2.2));
-  fragment = vec4(mix(display, vec3(.93, .925, .91), haze), 1.0);
+  vec3 fog = mix(vec3(.93, .925, .91) * mix(.08, 1.0, effects.x), vec3(.4, .02, .02), effects.y);
+  fragment = vec4(mix(display, fog, haze), 1.0);
+}
+`;
+
+// Passe de post-traitement : coup de contraste (noirs écrasés, clairs brûlés, couleurs saturées).
+const postVertexSource = `#version 300 es
+out vec2 uv;
+void main() {
+  vec2 p = vec2((gl_VertexID << 1) & 2, gl_VertexID & 2);
+  uv = p;
+  gl_Position = vec4(p * 2.0 - 1.0, 0.0, 1.0);
+}
+`;
+
+const postFragmentSource = `#version 300 es
+precision highp float;
+uniform sampler2D frame;
+uniform vec2 contrast;
+in vec2 uv;
+out vec4 fragment;
+
+void main() {
+  float k = contrast.x;
+  vec3 c = texture(frame, uv).rgb;
+  float luma = dot(c, vec3(.299, .587, .114));
+  c = mix(vec3(luma), c, 1.0 + .8 * k);
+  c = (c - .5) * (1.0 + 3.2 * k) + .5;
+  fragment = vec4(clamp(c, 0.0, 1.0), 1.0);
 }
 `;
 
@@ -270,6 +324,22 @@ export function viewRay(view, x = 0, y = 0) {
     value + x * view.lens[0] * view.right[i] + y * view.lens[1] * view.up[i]);
   const length = Math.hypot(...direction);
   return direction.map(value => value / length);
+}
+
+function link(gl, sources) {
+  const program = gl.createProgram();
+  for (const [kind, source] of sources) {
+    const shader = compile(gl, kind, source);
+    gl.attachShader(program, shader);
+    gl.deleteShader(shader);
+  }
+  gl.linkProgram(program);
+  if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
+    const error = gl.getProgramInfoLog(program);
+    gl.deleteProgram(program);
+    throw new Error(error);
+  }
+  return program;
 }
 
 function compile(gl, kind, source) {
@@ -565,16 +635,16 @@ function uploadSigns(gl, signs, images) {
       pen.textAlign = 'left';
       if ('letterSpacing' in pen) pen.letterSpacing = '0px';
     } else {
-      // Cartel : carte crème à filet fin.
-      pen.fillStyle = '#f2eee6';
+      // Cartel : carte sombre à filet fin.
+      pen.fillStyle = '#24211d';
       pen.fillRect(x, y, 512, 128);
-      pen.strokeStyle = '#cfc7b9';
+      pen.strokeStyle = '#4c463d';
       pen.lineWidth = 2;
       pen.strokeRect(x + 1, y + 1, 510, 126);
-      pen.fillStyle = '#1d1b18';
+      pen.fillStyle = '#f1eadb';
       pen.font = '500 34px ' + sans;
       pen.fillText(title, x + 30, y + 60, 452);
-      pen.fillStyle = '#7a7268';
+      pen.fillStyle = '#b3a895';
       pen.font = '400 18px ' + sans;
       if ('letterSpacing' in pen) pen.letterSpacing = '2px';
       pen.fillText(caption.toUpperCase(), x + 30, y + 96, 452);
@@ -614,17 +684,40 @@ function uploadMarble(gl, program, image) {
 export function createRenderer(canvas, marbleImage, images) {
   const gl = canvas.getContext('webgl2', { alpha: false, antialias: true });
   if (!gl) throw new Error('WebGL 2 indisponible');
-  const program = gl.createProgram();
-  for (const [kind, source] of [[gl.VERTEX_SHADER, vertexSource], [gl.FRAGMENT_SHADER, fragmentSource]]) {
-    const shader = compile(gl, kind, source);
-    gl.attachShader(program, shader);
-    gl.deleteShader(shader);
-  }
-  gl.linkProgram(program);
-  if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
-    const error = gl.getProgramInfoLog(program);
-    gl.deleteProgram(program);
-    throw new Error(error);
+  const program = link(gl, [[gl.VERTEX_SHADER, vertexSource], [gl.FRAGMENT_SHADER, fragmentSource]]);
+  const post = link(gl, [[gl.VERTEX_SHADER, postVertexSource], [gl.FRAGMENT_SHADER, postFragmentSource]]);
+  gl.useProgram(post);
+  gl.uniform1i(gl.getUniformLocation(post, 'frame'), 2);
+  const contrastUniform = gl.getUniformLocation(post, 'contrast');
+  const emptyVao = gl.createVertexArray();
+  let target = null;
+  // Image intermédiaire, créée seulement pendant un coup de contraste.
+  function offscreen(width, height) {
+    if (target?.width === width && target?.height === height) return target;
+    if (target) {
+      gl.deleteFramebuffer(target.buffer);
+      gl.deleteTexture(target.color);
+      gl.deleteRenderbuffer(target.depth);
+    }
+    const color = gl.createTexture();
+    gl.activeTexture(gl.TEXTURE2);
+    gl.bindTexture(gl.TEXTURE_2D, color);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, width, height, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    gl.activeTexture(gl.TEXTURE0);
+    const depth = gl.createRenderbuffer();
+    gl.bindRenderbuffer(gl.RENDERBUFFER, depth);
+    gl.renderbufferStorage(gl.RENDERBUFFER, gl.DEPTH_COMPONENT24, width, height);
+    const buffer = gl.createFramebuffer();
+    gl.bindFramebuffer(gl.FRAMEBUFFER, buffer);
+    gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, color, 0);
+    gl.framebufferRenderbuffer(gl.FRAMEBUFFER, gl.DEPTH_ATTACHMENT, gl.RENDERBUFFER, depth);
+    gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+    target = { width, height, color, depth, buffer };
+    return target;
   }
   gl.useProgram(program);
   const uniforms = Object.fromEntries(['eye', 'right', 'up', 'forward', 'lens'].map(name =>
@@ -635,6 +728,7 @@ export function createRenderer(canvas, marbleImage, images) {
   const floorContacts = gl.getUniformLocation(program, 'floorContacts[0]');
   const spotUniform = gl.getUniformLocation(program, 'spots[0]');
   const spotCount = gl.getUniformLocation(program, 'spotCount');
+  const effectsUniform = gl.getUniformLocation(program, 'effects');
   const meshes = new Map();
   const components = 13;
   const stride = components * Float32Array.BYTES_PER_ELEMENT;
@@ -670,7 +764,7 @@ export function createRenderer(canvas, marbleImage, images) {
         gpu.texture = uploadSigns(gl, gpu.chunk.signs, images);
       }
     },
-    draw(view, chunks) {
+    draw(view, chunks, effects = { light: 1, fire: 0, gray: 0, contrast: 0, time: 0 }) {
       const { clientWidth, clientHeight } = canvas;
       if (!clientWidth || !clientHeight) return;
       const ratio = Math.min(window.devicePixelRatio || 1, 1.35,
@@ -682,6 +776,9 @@ export function createRenderer(canvas, marbleImage, images) {
         canvas.height = height;
       }
       gl.viewport(0, 0, width, height);
+      const boosted = effects.contrast > .001;
+      gl.useProgram(program);
+      gl.bindFramebuffer(gl.FRAMEBUFFER, boosted ? offscreen(width, height).buffer : null);
       gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
       for (const name of ['eye', 'right', 'up', 'forward']) gl.uniform3fv(uniforms[name], view[name]);
       gl.uniform2fv(uniforms.lens, view.lens);
@@ -697,6 +794,9 @@ export function createRenderer(canvas, marbleImage, images) {
         const gpu = meshes.get(chunk.id) ?? upload(chunk);
         const halfWidth = (area.maxX - area.minX) / 2;
         gl.uniform4f(localLighting, area.minX + halfWidth, light.height, light.ambient, halfWidth);
+        // Les effets ne touchent que la salle du Futur.
+        if (chunk.id === 'futur') gl.uniform4f(effectsUniform, effects.light, effects.fire, effects.gray, effects.time);
+        else gl.uniform4f(effectsUniform, 1, 0, 0, effects.time);
         gl.uniform1i(contactCount, gpu.contactData.length / 4);
         if (gpu.contactData.length) gl.uniform4fv(floorContacts, gpu.contactData);
         gl.uniform1i(spotCount, gpu.spotData.length / 4);
@@ -716,6 +816,17 @@ export function createRenderer(canvas, marbleImage, images) {
       }
       gl.depthMask(true);
       gl.disable(gl.BLEND);
+      if (!boosted) return;
+      gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+      gl.disable(gl.DEPTH_TEST);
+      gl.useProgram(post);
+      gl.activeTexture(gl.TEXTURE2);
+      gl.bindTexture(gl.TEXTURE_2D, target.color);
+      gl.activeTexture(gl.TEXTURE0);
+      gl.uniform2f(contrastUniform, effects.contrast, effects.time);
+      gl.bindVertexArray(emptyVao);
+      gl.drawArrays(gl.TRIANGLES, 0, 3);
+      gl.enable(gl.DEPTH_TEST);
     },
   };
 }
