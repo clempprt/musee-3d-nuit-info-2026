@@ -1,0 +1,20 @@
+// Configuration du Worker Cloudflare qui publie le musée (https://musee-3d-nuit-info-2026.clementpeyrot16.workers.dev).
+// Le nom doit rester celui du Worker créé dans Cloudflare.
+{
+  "name": "musee-3d-nuit-info-2026",
+  "main": "worker/index.js",
+  "compatibility_date": "2025-02-24",
+  // Fichiers publics : la racine du dépôt, moins ce que liste .assetsignore (code serveur, CI, docs…).
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS"
+  },
+  // Base D1 du compteur de visites, créée avec la juridiction UE (données stockées dans l'UE).
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "musee-audience",
+      "database_id": "615e7259-3b99-42d3-a884-cc9b4deb4227"
+    }
+  ]
+}

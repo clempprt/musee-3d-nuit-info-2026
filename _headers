@@ -1,5 +1,5 @@
-# En-têtes de sécurité et de confidentialité des pages statiques (Cloudflare Pages).
-# Les réponses des fonctions (/compteur, /stats) posent leurs propres en-têtes.
+# En-têtes de sécurité et de confidentialité des fichiers statiques (Cloudflare Workers, static assets).
+# Les réponses du Worker (/compteur, /stats) posent leurs propres en-têtes.
 /*
   Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; frame-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
   Referrer-Policy: same-origin
